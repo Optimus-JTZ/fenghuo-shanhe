@@ -24,6 +24,8 @@ function renderer(media) {
   const scans = library(/\.(jpg|png|mesh)$/)
   const sounds = library(/\.mp3$/)
   const bundle = esbuild.buildSync({
+    // Keep the renderer byte-identical even if the checkout is inside a different workspace.
+    tsconfigRaw: { compilerOptions: { alwaysStrict: true } },
     absWorkingDir: root,
     entryPoints: ['src/main.js'], bundle: true, write: false, format: 'iife',
     target: 'es2020', charset: 'utf8', minify: true, legalComments: 'inline',

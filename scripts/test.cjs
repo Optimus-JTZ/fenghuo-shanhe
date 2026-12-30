@@ -16,7 +16,7 @@ for (const [name, meta] of Object.entries(manifest.files)) {
 for (const n of ['desktop.cjs','window.cjs','index.html','game.css','typography.css','chapters09.css']) {
   assert.ok(fs.statSync(path.join(root,'src',n)).isFile())
 }
-const options = {bundle:true,write:false,format:'iife',target:'es2020',define:{__QA__:'false'},logLevel:'silent'}
+const options = {tsconfigRaw:{compilerOptions:{alwaysStrict:true}},bundle:true,write:false,format:'iife',target:'es2020',define:{__QA__:'false'},logLevel:'silent'}
 const output = esbuild.buildSync({...options,entryPoints:['src/main.js']})
 assert.ok(output.outputFiles[0].contents.length > 0)
 const code = esbuild.buildSync({...options,globalName:'game',stdin:{

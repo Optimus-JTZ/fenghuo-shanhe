@@ -45,7 +45,7 @@ const selected=only.length?only:land
 `
 module.exports=function test(code){
   const contents=boot+code+'\npreload().then(run).catch(e=>{console.error(e.stack);process.exitCode=1})'
-  const built=require('esbuild').buildSync({stdin:{contents,resolveDir:root},platform:'node',bundle:true,format:'cjs',write:false,define:{__QA__:'true'}})
+  const built=require('esbuild').buildSync({tsconfigRaw:{compilerOptions:{alwaysStrict:true}},stdin:{contents,resolveDir:root},platform:'node',bundle:true,format:'cjs',write:false,define:{__QA__:'true'}})
   new Function('require',built.outputFiles[0].text)(require)
 }
 if(require.main===module)module.exports(`
