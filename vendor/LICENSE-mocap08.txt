@@ -1,0 +1,36 @@
+CMU Graphics Lab Motion Capture Database
+Carnegie Mellon University
+https://mocap.cs.cmu.edu/
+
+The data used in this project was obtained from mocap.cs.cmu.edu.
+The database was created with funding from NSF EIA-0196217.
+
+MotionBuilder-friendly BVH conversion by Bruce Hahne (cgspeed).
+Files retrieved via https://github.com/una-dinosauria/cmu-mocap
+https://github.com/una-dinosauria/cmu-mocap/blob/master/READMEFIRST.txt
+
+The database permits use within commercial products. Resale of the
+motion data as a standalone product, including converted form, is not
+permitted. The BVH converter adds no further restrictions.
+
+This game embeds selected retargeted animation channels from the following
+trials, combined with the game characters' own procedural motion and IK.
+The original BVH files are not distributed with this game.
+
+90_16   floor contact during the end of a fall
+127_05  deceleration and stop
+127_06  run
+127_15  left turn
+127_25  jump over an obstacle
+139_01  looking around
+139_02  shifting weight
+139_09  ducking
+139_10  run
+139_25  giving directions
+139_28  walking
+143_32  walking
+
+本作从卡内基梅隆大学图形学实验室公开的真人动作捕捉资料中
+选取片段，经 Blender 采样、比例校正、分层混合和游戏内逆向
+运动学约束后用于虚构士兵。仅包含用于本作的派生动作曲线。
+手指、枪械、急救、面部与翻窗接触约束由本项目制作。

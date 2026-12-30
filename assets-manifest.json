@@ -1,0 +1,1119 @@
+{
+  "version": "0.33.0",
+  "archive": {
+    "url": "https://github.com/Optimus-JTZ/fenghuo-shanhe/releases/download/v0.33.0/Fenghuo-Shanhe-0.33.0-win-x64.zip",
+    "bytes": 830603336,
+    "sha256": "7dfd7a39cb200e5cd00977c8f32ad39618e1e615d0b1a771528fdfd0f3d2de87"
+  },
+  "asar": {
+    "entry": "Windows-x64-v0.33/resources/app.asar",
+    "bytes": 1075426118,
+    "sha256": "741b9b9b462ca7fb38f287623c4595207877e802ea0792f2903e25bd42475637"
+  },
+  "files": {
+    "action.mp3": {
+      "bytes": 248468,
+      "sha256": "d8dd18329d94afb0f3be76a60bec19b4d645f30e68d169c29e3cc3ac4753051c"
+    },
+    "action10.mp3": {
+      "bytes": 705836,
+      "sha256": "107d8957069a30cd582fdd29d5c35e3f4857d59994c9dc5da41e56091d71e289"
+    },
+    "actors19.mp3": {
+      "bytes": 535172,
+      "sha256": "2c07232c87c3b3539b7040c7fd27e05a3533eb3dbf2225662ffc58575ddfd8f4"
+    },
+    "adobe28_Diffuse.png": {
+      "bytes": 3712965,
+      "sha256": "1b22650a0d3c517026facec0dcdd3aa0e01c70da6af5ed19d8f7150d8a042368"
+    },
+    "air13.mp3": {
+      "bytes": 1026092,
+      "sha256": "47e8a6c78cfe051292c0543b5f12dc8acdbc9f7ae9a0c1962af165032399fad8"
+    },
+    "answers25.mp3": {
+      "bytes": 3246860,
+      "sha256": "a2ff887729773028b9255cef2d497418729951a1182af717ef4bce621c95f5df"
+    },
+    "arcadeLight20.mesh": {
+      "bytes": 9297032,
+      "sha256": "da25eea0fa39b0c22527d6c8cc5a070be44d615787db8f100a226f2d970ca6c9"
+    },
+    "artisan28.mesh": {
+      "bytes": 2174760,
+      "sha256": "71323cfc10c9baf39970ac1a39df2b4ceda520dad99f5fd88f7cf8a41cca1d67"
+    },
+    "ballast29_Diffuse.png": {
+      "bytes": 4122656,
+      "sha256": "be640fd2a8493093b5a3dffbc47ed5c034ed8c31d037b5cf47e5f786d7b8755a"
+    },
+    "barges28.mesh": {
+      "bytes": 2521664,
+      "sha256": "25a4f9890df0db9394be1823f2eb956d185032db961c7ead2f6693457d155c9b"
+    },
+    "bark29_Diffuse.png": {
+      "bytes": 4341510,
+      "sha256": "a1f9d0dcfbf082255acb54fa6ff161c4c1cdfbf4786b4b6af2275d9f30d2b565"
+    },
+    "boards27_Diffuse.png": {
+      "bytes": 3283075,
+      "sha256": "0678f1a7aab37d8e6b1167e777b046eeabd14f7573a91656154b088cf1cf94b8"
+    },
+    "boats27.mesh": {
+      "bytes": 2890052,
+      "sha256": "7222694d80aa8cde4682ccc1e3da8354acfcc48f498ebd4bda3dbf6e16a196c1"
+    },
+    "brick_Diffuse.jpg": {
+      "bytes": 4009824,
+      "sha256": "58c268fc076af4f8a6f645db037141ae12b6a8e045320ad4526e02e9840753ac"
+    },
+    "brick_nor_gl.jpg": {
+      "bytes": 4531120,
+      "sha256": "87fb0bb453347772015ba124db0ebb39fb5a9687a8f3e4d77172fabd017a0fd3"
+    },
+    "brick_Rough.jpg": {
+      "bytes": 391526,
+      "sha256": "0567ea80ad98578f7160ed7880352b3b84d877afe8abbb538c1bb02586aa6e64"
+    },
+    "carter29.mesh": {
+      "bytes": 3865272,
+      "sha256": "baa6051c385d742d3163e21645b40739648919a9a63191cec6e737ec6dfb18ca"
+    },
+    "cast.mesh": {
+      "bytes": 25062962,
+      "sha256": "64ba5521549643a07095f95365d7c0b274c388206fbe12e96666c7d4475f272c"
+    },
+    "castface.png": {
+      "bytes": 2361419,
+      "sha256": "5292ea36d6aa34e836a91359f981ee7d2fbf99f128b8fb03efb88033af60f896"
+    },
+    "chapter.ttf": {
+      "bytes": 1601808,
+      "sha256": "2f185e6446b6e68674aa6248dc447773472802dbfe80d72203e72b3f8aeb5ba3"
+    },
+    "cinder27_Diffuse.png": {
+      "bytes": 4584788,
+      "sha256": "6254025ae756f1f51642a102bf93f0ee6026f6d462064beccfdca4e8c1e54355"
+    },
+    "city08.mp3": {
+      "bytes": 1153580,
+      "sha256": "79bb40dd934ca23e7a1bfc3aba77a98a6a5542a8a04b99c97008f54b0a73174f"
+    },
+    "civic27.mesh": {
+      "bytes": 1843356,
+      "sha256": "56bed143ee228b959a4a9ef86b6f27e551440269ca1c0e8317a5e852c154356b"
+    },
+    "company23.mp3": {
+      "bytes": 2215604,
+      "sha256": "749bcd27986a7498d7942f03b314507999f5cd93d34d74d623b473d95fd64389"
+    },
+    "cover.png": {
+      "bytes": 2225826,
+      "sha256": "8f4b59bce11788c0eba0c2dca2bdc7b0a066311842e1599740dad73c570c6a42"
+    },
+    "depot28.mesh": {
+      "bytes": 2163780,
+      "sha256": "554fb2be2545c86d61e2e8e68765337380557b5a5f2d736867f321807d64a23f"
+    },
+    "effects22.mp3": {
+      "bytes": 957932,
+      "sha256": "cbf6d2996b1b2d6b3fc1480a5e18c990dbad89a0eca1d58d691cb2fbd32f441e"
+    },
+    "events09.mp3": {
+      "bytes": 757388,
+      "sha256": "2514b17e24cb91dac684f6e1ddd9f8deb42a25285afb84b6bba9a226936cfa87"
+    },
+    "fieldwork24.mesh": {
+      "bytes": 8833852,
+      "sha256": "301e09ca21f0d36eed23f899c1b6ef398bc5c8300aada76d58b2583c3ce9515c"
+    },
+    "figures.ttf": {
+      "bytes": 41668,
+      "sha256": "05596e58de9b4a72725f15c6a69d3448a3c2e9d2450d23fa1946a2cd4c63ef20"
+    },
+    "firebox30.mesh": {
+      "bytes": 2830152,
+      "sha256": "b46aee2d87846427fcef30ae6d11d8bc414f7de682336722435860be4cb4ba4d"
+    },
+    "flames.png": {
+      "bytes": 1227847,
+      "sha256": "4f45e1e522300a67bc3058c39513800095196ef474dab7929d22616684ed60bb"
+    },
+    "floor_Diffuse.jpg": {
+      "bytes": 2559056,
+      "sha256": "8662d6f8f1c40277a507fa259cd79392346e598de68add790b4102170092e34d"
+    },
+    "floor_nor_gl.jpg": {
+      "bytes": 3100672,
+      "sha256": "7fef61132d948d0e6476824289a21f8aa76a7930e2647ece0a0279d6972550f3"
+    },
+    "floor_Rough.jpg": {
+      "bytes": 518102,
+      "sha256": "84c37e42dd93de6c3743c7bca3558a7264cc6b8be3d0ae74babe0cdf98d5f877"
+    },
+    "foam30.png": {
+      "bytes": 2312761,
+      "sha256": "698310a203274f701c5aee6ce07ce8b6cb03c04f3fa6119635abfd61c9c613af"
+    },
+    "forms27.mesh": {
+      "bytes": 53577,
+      "sha256": "b5d32602ac97c5349aa2da2644dd2d005ab356012db7c63423b4eb1176c8e915"
+    },
+    "forms28.mesh": {
+      "bytes": 89821,
+      "sha256": "46131b6a205c8cbb735723f7859312ba4daacee9b76a22d9340a9110e3b469a7"
+    },
+    "forms29.mesh": {
+      "bytes": 33205,
+      "sha256": "0003aa53b04f4ea968193fb763b25ac192e1934e8bfc367cb5538cb35c28c07c"
+    },
+    "forms30.mesh": {
+      "bytes": 45701,
+      "sha256": "5ed42fc8e803bf2cc62d6ac5aa37257e900515d0b459ae42fd97ea3af529bcfb"
+    },
+    "forms31.mesh": {
+      "bytes": 27338,
+      "sha256": "ee1589ce9d5d856557d756376e9886102852d3b29786bf5a4f3eae9d65badac6"
+    },
+    "forms32.mesh": {
+      "bytes": 24978,
+      "sha256": "b15c043507c9b08605613dae4e900095cb1927bfb3fef4f0e97bea7f25e3f374"
+    },
+    "forms33.mesh": {
+      "bytes": 20725,
+      "sha256": "02627af90fba2183674e811249e7992755df7c986ba14ecfe4dd3116f153c452"
+    },
+    "fort32.mesh": {
+      "bytes": 1490252,
+      "sha256": "21a07dc8838a96b37817093cfc8ed4d6a59fe95a1222de7b0b301ab8d8c0e8f3"
+    },
+    "foundry28.mesh": {
+      "bytes": 2185064,
+      "sha256": "60af2ea1439ecbb5f50203883b5cebcf8cbe8459d68effa687159cb2a511d7b8"
+    },
+    "furnish20.mesh": {
+      "bytes": 10250324,
+      "sha256": "8fc43c50e26ee8e46fca7668847f3f207587f4d7af252ce8d8fc3a6de101d54b"
+    },
+    "gate30.mesh": {
+      "bytes": 2967968,
+      "sha256": "dd274914f8e3eebb6b9253c223699e6ed4ef4cafeb85749215cb36c01c0983bb"
+    },
+    "goods27.mesh": {
+      "bytes": 2510520,
+      "sha256": "aa38f4f41c94a550ea386b843e7a818c32ba1e35a3afc25e9fb4a45aab841c63"
+    },
+    "grove20.mesh": {
+      "bytes": 4459064,
+      "sha256": "cecf6926b14d08a45c1e9a243398c9a5361a30871b3acb5970b7485cff06628b"
+    },
+    "han32.mesh": {
+      "bytes": 2984148,
+      "sha256": "9aa279464fc9a58ba688b7711a10debe345ec019f1090f2b494957fd2fb9a1db"
+    },
+    "heng32.mesh": {
+      "bytes": 4610672,
+      "sha256": "c204d09dc7ef94d982fb5ac1cf35ed835ef0913fff8adf30a419612fbedb6306"
+    },
+    "hold30.mesh": {
+      "bytes": 4958920,
+      "sha256": "25337c49b2863d019090ac091b89d6d0e615a60ea7e98c3252d0bfdeddfd9838"
+    },
+    "impact08.mp3": {
+      "bytes": 577580,
+      "sha256": "d5b79bd78c6d559a7b09ae6cdbd767d51e77e046b47ec0b2ac469d925e6f6917"
+    },
+    "indoor27.mesh": {
+      "bytes": 3511036,
+      "sha256": "267cb2b2d589f371d1f98d0769f2c6a253093bea86a61873ff8bdb512798c8c4"
+    },
+    "industry27.mesh": {
+      "bytes": 2291084,
+      "sha256": "021ca9ab9c9aa7b5cbe981a3b6127dbe3e71d5706fe18d3cc96dbda924d44bc6"
+    },
+    "interface.ttf": {
+      "bytes": 1158116,
+      "sha256": "ab7976ca9050f3523cb8ca7a77fbc675ddbf4e805ecac965057cacdd4642429b"
+    },
+    "interiors19.mesh": {
+      "bytes": 7817732,
+      "sha256": "5a67fef2b573ae00ebd6f61335cf269328544f34be2e9c20121a6c2e0408ebe5"
+    },
+    "jute_Diffuse.jpg": {
+      "bytes": 3680469,
+      "sha256": "14a21d84cdd20cb3c64457b070d1ce220496e25652de063709ceed2ab453ee09"
+    },
+    "jute_nor_gl.jpg": {
+      "bytes": 3932047,
+      "sha256": "822d1e1df6b9d9cf362db09ddc6b99eb31f56215e32dc1afe1a983979e3db982"
+    },
+    "jute_Rough.jpg": {
+      "bytes": 956823,
+      "sha256": "a828755c5ddc9af0697eeed46427c5145df1dea5f1e2839f643156a285282fed"
+    },
+    "keeps22.mesh": {
+      "bytes": 10302944,
+      "sha256": "347bcfd5c8c671aa58ca130d62d8d6f1d1ff48da4ec4c53004cc485296f1f891"
+    },
+    "kiln27_Diffuse.png": {
+      "bytes": 3692266,
+      "sha256": "42cc5e0352a2cdcdb31da11ab40c850b6d26a3261144b35440984a4226d84973"
+    },
+    "ledge29_Diffuse.png": {
+      "bytes": 3809692,
+      "sha256": "dfa9ff78c2f6a53815691eb785119f015ab2aa29f2d9256e8e7fbed6fffa5da3"
+    },
+    "ledgers.png": {
+      "bytes": 3840993,
+      "sha256": "4a276d7936c3d1165e821cedb436a2fee7eb9eb11ff576878d889fc696d4677f"
+    },
+    "liao33.mesh": {
+      "bytes": 3480504,
+      "sha256": "ea90b27ffc819ec8e4df204abc2f0c7aff98b5991a9e511adfdbc2a25e988341"
+    },
+    "looms28.mesh": {
+      "bytes": 4846956,
+      "sha256": "111d17e2d2c86a85b9c8c6da5c3904c6539df020c125e146691ca17774f7f3dd"
+    },
+    "luo31.mesh": {
+      "bytes": 4043984,
+      "sha256": "ab89e447ddad03a7320283ca28ebe80c5fe76cedbb47e36e73b9e490bcdccccc"
+    },
+    "man10.mp3": {
+      "bytes": 1676780,
+      "sha256": "cbcd44bb9bdb662a504437213a0bd013aa3c361449ecb1833c4f24d793add48c"
+    },
+    "manface.png": {
+      "bytes": 2132959,
+      "sha256": "7a6b43566c22b4f5c74bd2e5ca3c9fa1570e9e6307dc50b73d4bb34e5bcdb87a"
+    },
+    "market27.mesh": {
+      "bytes": 3229604,
+      "sha256": "5e4480ebec2ed60eae4cbdafb04a89fd4144d9210416d416b18621c742f060f4"
+    },
+    "mill29.mesh": {
+      "bytes": 3611168,
+      "sha256": "05a38af3dd75d9ae518c8e2a3805d8d7d806afa72b71fe9c764fe490da8a2985"
+    },
+    "nen29.mesh": {
+      "bytes": 3561484,
+      "sha256": "5466a4ea50189dd5da9674875709942769d7b82a1d8dc446e770941e34b8f36d"
+    },
+    "net30.mesh": {
+      "bytes": 4013120,
+      "sha256": "32774211f857cd9850e1973764bbd1c61bc93dbdf5f147ca24085d519f435401"
+    },
+    "nightsky.png": {
+      "bytes": 1670350,
+      "sha256": "093249448efdf149fde06c6e968e836316797cfa423582facd84c197de53d584"
+    },
+    "orchard27.mesh": {
+      "bytes": 4603084,
+      "sha256": "35c31a79a06833d56df80e931bb198d3acfdfe8af4c0e61d626c438dab0c82eb"
+    },
+    "patina_Diffuse.jpg": {
+      "bytes": 3207686,
+      "sha256": "7d93c1c1ddea11e78c4eeae1d434a8efaa34efcdbef906be4e7922b94ab93cde"
+    },
+    "patina_nor_gl.jpg": {
+      "bytes": 2131951,
+      "sha256": "52146ffc4d61635e384369ea5df66a91eb45a2dc0e18955f042f07e076ea3831"
+    },
+    "patina_Rough.jpg": {
+      "bytes": 896656,
+      "sha256": "c95d5323bad558e8298375f4d8a2c37bb684df89018597a6d92d8ff1da12fa74"
+    },
+    "ping33.mesh": {
+      "bytes": 3373556,
+      "sha256": "883562bcc877655d5a3b576c5dd7d8997cafd3550292a17b0d19ee9998d6a76c"
+    },
+    "plaster_Diffuse.jpg": {
+      "bytes": 3096042,
+      "sha256": "1cf28fcd1a0aa5873055fbfaf791e4a1528e03d3eeea8f66af23aba651e71f54"
+    },
+    "plaster_nor_gl.jpg": {
+      "bytes": 2935964,
+      "sha256": "ffc110c57a6f98416a9cec390aeee80e1c6a3e6be627cfabfa041a55ccf96546"
+    },
+    "plaster_Rough.jpg": {
+      "bytes": 242497,
+      "sha256": "383584ed24edd4dd6e6a675fd822ec04152684ba15f4b0eda1f0dbe31979a7c6"
+    },
+    "plate16_ch_bridge_01_33.jpg": {
+      "bytes": 810219,
+      "sha256": "c6f0bccd8a529af9b467ea49bfb24f89ede64a1f7a1ee0244af0b30c7ea8abbd"
+    },
+    "plate16_ch_changsha_01_31.jpg": {
+      "bytes": 992433,
+      "sha256": "4f26d5a98927015b41cee427e398ebc56b55986000afe501fb4c00edd2e7dd59"
+    },
+    "plate16_ch_changsha_02_31.jpg": {
+      "bytes": 647744,
+      "sha256": "ff17b598178d92db68c770953bb3d57de3ad7a25155043d44529d10474a9b985"
+    },
+    "plate16_ch_changsha_03_31.jpg": {
+      "bytes": 838703,
+      "sha256": "933b5a6a68ba3aea353ecd27b9eb8bca38b9e63875d1e28b0c6ffb0802b0a341"
+    },
+    "plate16_ch_changsha_04_31.jpg": {
+      "bytes": 774657,
+      "sha256": "82e924d96290e68048b332e418d628cbc2424bfb0752324d20303ed49a0c6aae"
+    },
+    "plate16_ch_changsha_05_31.jpg": {
+      "bytes": 1052858,
+      "sha256": "8abdd65c61609fc25bd2daa5ca1cd6705e67c45b30f18a385bafc2e434ffcd76"
+    },
+    "plate16_ch_changsha_06_31.jpg": {
+      "bytes": 672217,
+      "sha256": "dd66fd59a1e5f1e203cfa91fe4c4d30111e097b46f7bc98ddd265f9689a640f4"
+    },
+    "plate16_ch_changsha_07_31.jpg": {
+      "bytes": 822687,
+      "sha256": "bfc26aab7e1e439f44406ad536c43fe3fc4a0cb228f30a73224914f84bc909b4"
+    },
+    "plate16_ch_changsha_08_31.jpg": {
+      "bytes": 737435,
+      "sha256": "87e1356d56f13b203cb568da7dd488c51209112bf42b705972b08b134e7b1031"
+    },
+    "plate16_ch_changsha_09_31.jpg": {
+      "bytes": 764105,
+      "sha256": "158d4f5b43fc444781e4a21976813a45586bcf8964ab27e80a550fa4a7310002"
+    },
+    "plate16_ch_changsha_10_31.jpg": {
+      "bytes": 656886,
+      "sha256": "8803c8baaab418a8292c8e09a01793f96baae12c8ae0203fed00909e9214aa84"
+    },
+    "plate16_ch_changsha_11_31.jpg": {
+      "bytes": 775250,
+      "sha256": "f855f9d60dbf4b972344b1329decdb6ff5a8a6759cf2c16895afc03ceebb0cd2"
+    },
+    "plate16_ch_dujiang_01_30.jpg": {
+      "bytes": 616815,
+      "sha256": "f9689fde9616de87c89d514869e24ac1aff02309bdb0faf290a189d5c7b2ae92"
+    },
+    "plate16_ch_dujiang_02_30.jpg": {
+      "bytes": 684625,
+      "sha256": "4035a4f0c5e13e934e6eef22233d7c2f412da26b5f5b92faa5474cc1c22c830d"
+    },
+    "plate16_ch_dujiang_03_30.jpg": {
+      "bytes": 592810,
+      "sha256": "3c081e07cff5d075ef1a7e19f5594dd3d85740d8e9ccd26c04b2fa67d77eefa0"
+    },
+    "plate16_ch_dujiang_04_30.jpg": {
+      "bytes": 796657,
+      "sha256": "9002e9515a91dcc5c68269e65ac33947b6a934300536c5ca48900b8d073eb5f3"
+    },
+    "plate16_ch_dujiang_05_30.jpg": {
+      "bytes": 701851,
+      "sha256": "a5cb3281db8335f1e2bf73d776692c699d664dab058914a58f7767d32e8eca9e"
+    },
+    "plate16_ch_dujiang_06_30.jpg": {
+      "bytes": 973665,
+      "sha256": "bb3c094d1df705e44f30432124cca7dc9af1a086ad5fd6324a06a2b127efde6e"
+    },
+    "plate16_ch_dujiang_07_30.jpg": {
+      "bytes": 756899,
+      "sha256": "5ea094f09499b0beb8238602759c87a0720ec685b2e299e6f9f3ff20e2ec51ed"
+    },
+    "plate16_ch_dujiang_08_30.jpg": {
+      "bytes": 809995,
+      "sha256": "0b6a7a19d3bb1d3dac5489b233d9f25d5cb2d576cd69f0954a33c9ee5f7001c5"
+    },
+    "plate16_ch_dujiang_09_30.jpg": {
+      "bytes": 475326,
+      "sha256": "a5588c18f4a44c14818c8031627cd59cbf7ad66146e23a01fdd2961843d9f971"
+    },
+    "plate16_ch_dujiang_10_30.jpg": {
+      "bytes": 839247,
+      "sha256": "7faed9c4176024d036edbd14f9d88b541242613f43929272f73de72405ea9534"
+    },
+    "plate16_ch_dujiang_11_30.jpg": {
+      "bytes": 922112,
+      "sha256": "12ee9687182649ac1584e1e7829671adfb91557022d24d9f9a3731ee6a75514f"
+    },
+    "plate16_ch_hengyang_01_32.jpg": {
+      "bytes": 1044829,
+      "sha256": "c2fc0dddf6e6777ede6b7ec66511a8d5059d5637c7e47880e23b54af43fdacd5"
+    },
+    "plate16_ch_hengyang_02_32.jpg": {
+      "bytes": 687007,
+      "sha256": "dd5bb278890cd64905074a3e6100b5cc5d64c3ab39f4e4e4fa48b7a034dbb964"
+    },
+    "plate16_ch_hengyang_03_32.jpg": {
+      "bytes": 923351,
+      "sha256": "5e98fec0fb5f6e8c23906ee2572f36b140f56b5aadb4a7372d374bd738e2c03c"
+    },
+    "plate16_ch_hengyang_04_32.jpg": {
+      "bytes": 598000,
+      "sha256": "884d7cd733eb2ea283c8032cd1ff180f70217bdf4708a8231f928e115cd6fd41"
+    },
+    "plate16_ch_hengyang_05_32.jpg": {
+      "bytes": 769228,
+      "sha256": "f70d61538f7d9b8747587a9d8eddbfc542c498ccb85e1bd199ecb9884c8fce8d"
+    },
+    "plate16_ch_hengyang_06_32.jpg": {
+      "bytes": 857807,
+      "sha256": "447476d0a0c731691df3c8ba622813d34d83fbfee31b61cc515f24a3c4a7d823"
+    },
+    "plate16_ch_hengyang_07_32.jpg": {
+      "bytes": 602043,
+      "sha256": "87f0b0a9d0aaa5a3e1eebcc60d71bb3ad036e4984507e6779bb15348f3c6de47"
+    },
+    "plate16_ch_hengyang_08_32.jpg": {
+      "bytes": 1025769,
+      "sha256": "b28e14238277b996b6af633a4fb8ed694d0153230d9db036fd45adb58d5f20bd"
+    },
+    "plate16_ch_hengyang_09_32.jpg": {
+      "bytes": 841595,
+      "sha256": "99ec3579123a29131f434837ac36138b54b18aa1c96ea07704d588cc43146789"
+    },
+    "plate16_ch_hengyang_10_32.jpg": {
+      "bytes": 756241,
+      "sha256": "61f0a2987bcd2c8b4f9e98f55e1fec7d2108766b934813ff9d838135191d6146"
+    },
+    "plate16_ch_hengyang_11_32.jpg": {
+      "bytes": 712762,
+      "sha256": "d619a88fa890f7e4855df4a4292072cb8765d0add9a483254a36c35932028971"
+    },
+    "plate16_ch_hengyang_12_32.jpg": {
+      "bytes": 877882,
+      "sha256": "35d43c2ccc72388989ad567accfdfa4fd3251a0f348788362183bd7c05c17abb"
+    },
+    "plate16_ch_huai_01_29.jpg": {
+      "bytes": 781752,
+      "sha256": "71a66edefc2315e2ac7b97b2c884363540c4b38d3f055a81668eebe44689d0fc"
+    },
+    "plate16_ch_huai_02_29.jpg": {
+      "bytes": 955563,
+      "sha256": "4a9c704189d8d338f826aeacce2df11cb1c98f335ca0c14c30d58f6bcb94d068"
+    },
+    "plate16_ch_huai_03_29.jpg": {
+      "bytes": 954291,
+      "sha256": "6406611da3ddb16f3411e2ce7584f1f484347e959fcb433c724bdc1544678a42"
+    },
+    "plate16_ch_huai_04_29.jpg": {
+      "bytes": 865632,
+      "sha256": "6f5e02b9fef24e59c8fc3a2b376878a3e2ba1b1147a9f58943cf2587ad80a581"
+    },
+    "plate16_ch_huai_05_29.jpg": {
+      "bytes": 1109961,
+      "sha256": "cac90f3d0eeaea77b66ac5f251b2c2f6dbaf4219249d62cb4863d90a99d2dd71"
+    },
+    "plate16_ch_huai_06_29.jpg": {
+      "bytes": 768000,
+      "sha256": "ef5d0d648b7f6bc72079716200d09bb6bc778b933995423a9c30081d9f3846ca"
+    },
+    "plate16_ch_huai_07_29.jpg": {
+      "bytes": 1050658,
+      "sha256": "148b5f1c0a90643ba43839ebfadeef6020a11700cf6c0095ead879312858f58e"
+    },
+    "plate16_ch_huai_08_29.jpg": {
+      "bytes": 731355,
+      "sha256": "f65b260296690809f768da8ada78aa85418bddcf68b0c3d42b602b60432bc21b"
+    },
+    "plate16_ch_huai_09_29.jpg": {
+      "bytes": 929894,
+      "sha256": "b9313a724f7008df54afdad1b913bcaad63e50d89348e8c35dce84a4235443e1"
+    },
+    "plate16_ch_huai_10_29.jpg": {
+      "bytes": 917635,
+      "sha256": "bf0e9b74fe5620313eaa409c94106a01f7561478474f17b0af62df58dd0affb7"
+    },
+    "plate16_ch_huai_11_29.jpg": {
+      "bytes": 853943,
+      "sha256": "c1f8832503823eb83b42deb4b49657a593ee19faf4d279b74a8c8643ef5fba31"
+    },
+    "plate16_ch_jiangqiao_01_29.jpg": {
+      "bytes": 862084,
+      "sha256": "0dd643590308e6b138594c98fb3daac7c27a9f1320325a184fe818c80b016fb8"
+    },
+    "plate16_ch_jiangqiao_02_29.jpg": {
+      "bytes": 737584,
+      "sha256": "47cfab2bf16e653c993c978b0938d4c0db7b9afddaaba09f5153d534195131e8"
+    },
+    "plate16_ch_liaoshen_01_33.jpg": {
+      "bytes": 987035,
+      "sha256": "fa3c7da15170939c336dae362eb73ed61854950b010f055e332dec0823b0be97"
+    },
+    "plate16_ch_liaoshen_02_33.jpg": {
+      "bytes": 872001,
+      "sha256": "ec9368907292bb0b24bc640416be79e64eaf67c91cbb4b435baf7a47f8fb782b"
+    },
+    "plate16_ch_liaoshen_03_33.jpg": {
+      "bytes": 628458,
+      "sha256": "f61c33c2d6b0815b1f4b61b1d7070b0111aad94ef46ba821a10aa446e134566e"
+    },
+    "plate16_ch_liaoshen_04_33.jpg": {
+      "bytes": 894806,
+      "sha256": "2e9509e69d0da5fa557454362e103790da52e0b39171cc7d6aa056af92010c0e"
+    },
+    "plate16_ch_liaoshen_05_33.jpg": {
+      "bytes": 807509,
+      "sha256": "ce9450f3c61d37ceac59b3d9580d92910cae0db677eb732a0e6a13459a39d919"
+    },
+    "plate16_ch_liaoshen_06_33.jpg": {
+      "bytes": 925598,
+      "sha256": "06bd3aa05975e6965d447859c17bcad88c11a884a0c3398025396af6e012e173"
+    },
+    "plate16_ch_liaoshen_07_33.jpg": {
+      "bytes": 550238,
+      "sha256": "e83eac765c3c5c35902223af9c3bf9d914c8bb20d7405d1741555413180015e4"
+    },
+    "plate16_ch_liaoshen_08_33.jpg": {
+      "bytes": 540038,
+      "sha256": "5ffc420bb166c48efde71db8b3318772a815cda86a562dd9c4d14fc9f5e36c5f"
+    },
+    "plate16_ch_liaoshen_09_33.jpg": {
+      "bytes": 892763,
+      "sha256": "d3a8b4c1144f0c9e6e413dabfd3b0dbd38fecfc76a4770309769bb311b78607f"
+    },
+    "plate16_ch_liaoshen_10_33.jpg": {
+      "bytes": 1058934,
+      "sha256": "7bfa6e997bd41d901568872e7c7b40c55092b7e18d959e4f4eff4cab9f602782"
+    },
+    "plate16_ch_liaoshen_11_33.jpg": {
+      "bytes": 786090,
+      "sha256": "6533320f92e99636b9558271025dc8ca104f32517e13ce8c22f61cd61012919c"
+    },
+    "plate16_ch_luodian_01_31.jpg": {
+      "bytes": 1014897,
+      "sha256": "2d007a9fe3a9191e129c3f5cdee39d018d1e24e40def3194b1acc11cdd637aac"
+    },
+    "plate16_ch_luodian_02_31.jpg": {
+      "bytes": 800066,
+      "sha256": "309aa77589d93773691a7385b834c364af4a566011a4a4a9426c4bc4e3a060b4"
+    },
+    "plate16_ch_luodian_03_31.jpg": {
+      "bytes": 670414,
+      "sha256": "99cc0a91270d4a47ad5712742f560de18e8157f1ab825a2b0317b46ebd8dca17"
+    },
+    "plate16_ch_luodian_04_31.jpg": {
+      "bytes": 991079,
+      "sha256": "5faabd84a7c838a7107bf4e3409f8c4d4dd10a491e78e8a0f68bbd70fbc6858f"
+    },
+    "plate16_ch_luodian_05_31.jpg": {
+      "bytes": 845872,
+      "sha256": "2c0d0f1a01149cae2435cc18a752c53270a53e7e3687bc4514d0f21d143b1ffd"
+    },
+    "plate16_ch_luodian_06_31.jpg": {
+      "bytes": 898155,
+      "sha256": "6c121e7d9ecc778301a7879b7ecc8e5f2378320ed60ddb1ca277c00d971c1854"
+    },
+    "plate16_ch_luodian_07_31.jpg": {
+      "bytes": 587807,
+      "sha256": "f2e77df0c88862e5298bd001708c4b4fbbf46bc726164fd29fb71510e840c55c"
+    },
+    "plate16_ch_luodian_08_31.jpg": {
+      "bytes": 748917,
+      "sha256": "09699afa3254227d18e115e358ea22600a5954de75e8858bb2638f7a9dc10320"
+    },
+    "plate16_ch_luodian_09_31.jpg": {
+      "bytes": 753741,
+      "sha256": "f4cf768546ec510fab27846f22c7f995ad6cfb7968cebd18185065c58319eafb"
+    },
+    "plate16_ch_luodian_10_31.jpg": {
+      "bytes": 695281,
+      "sha256": "55469d5b1794ba374d118d3a85ed9286565a96278ff612ef5e8d8e11ed3b34d7"
+    },
+    "plate16_ch_pingjin_01_33.jpg": {
+      "bytes": 707592,
+      "sha256": "fca553bb7efb2e25cbd77953e41c5fad3d9646914fe45d6a80e4262f6ee2169d"
+    },
+    "plate16_ch_pingjin_02_33.jpg": {
+      "bytes": 746662,
+      "sha256": "609b5146ea10977a94722ef8fa9742f24cac75ba5881690ea5d2500e50308f76"
+    },
+    "plate16_ch_pingjin_03_33.jpg": {
+      "bytes": 778629,
+      "sha256": "45f1aef1782c97e834538cbd69a027e347864df5bea7ee392389363d9bc77ecf"
+    },
+    "plate16_ch_pingjin_04_33.jpg": {
+      "bytes": 658087,
+      "sha256": "8ad4442eefafdbc449d34f921f48930519bb62531e11c72c66e754626557dd86"
+    },
+    "plate16_ch_pingjin_05_33.jpg": {
+      "bytes": 631546,
+      "sha256": "ffb3226e86b77867262eb5c3657f320f9c22b987e87e72f26fadeae9c5121636"
+    },
+    "plate16_ch_pingjin_06_33.jpg": {
+      "bytes": 706102,
+      "sha256": "619fe298bc492a79a7ab6e0e72c5b9b1b1b706bc5616b0b0cc754479abf8ee92"
+    },
+    "plate16_ch_pingjin_07_33.jpg": {
+      "bytes": 699951,
+      "sha256": "3914a50c76989f709d5f30fa9d925981e1024a7829b770bfb6f783d91218df66"
+    },
+    "plate16_ch_pingjin_08_33.jpg": {
+      "bytes": 552559,
+      "sha256": "be70e6a8379e959e74cc9f9d12e361742342cc32e84db676070ecccbc01698cf"
+    },
+    "plate16_ch_pingjin_09_33.jpg": {
+      "bytes": 693366,
+      "sha256": "10dd15deedb31ef09b311c403dd95759f28432c3e3de2ad1494156756132c3b3"
+    },
+    "plate16_ch_pingjin_10_33.jpg": {
+      "bytes": 757977,
+      "sha256": "e780171c76ef233dbc7f80cb415563bf1d6f5ef8a6584f99f44f6f71691394f8"
+    },
+    "plate16_ch_pingjin_11_33.jpg": {
+      "bytes": 933341,
+      "sha256": "911c3667ca4d31ee3c41acb5c5de007189580ba6da7eaa753764ace573598dc5"
+    },
+    "plate16_ch_rail_01_31.jpg": {
+      "bytes": 970799,
+      "sha256": "858aa1ddd7db4454279882b8561afb43ae7228406233a96ee49f75cdb1fdfbd0"
+    },
+    "plate16_ch_rail_02_29.jpg": {
+      "bytes": 803397,
+      "sha256": "c991cbc8c4e3a38fb1efca2d50de2bdbd28168d89bad960dc346a5f640d56f75"
+    },
+    "plate16_ch_rail_03_32.jpg": {
+      "bytes": 913716,
+      "sha256": "1d37a1d96e987eac0955db68a8ad27e55d7a74a657298a9aebf5d9f3c7212ecc"
+    },
+    "plate16_ch_rail_04_29.jpg": {
+      "bytes": 1003734,
+      "sha256": "51799549e460f158c358fc90e7586ea8a09a338737f10e9e7c87c535572edfdc"
+    },
+    "plate16_ch_rail_05_31.jpg": {
+      "bytes": 956131,
+      "sha256": "fe2c2eef40c095ce8be676cd622739c33817dd0c721d74fe90e75c004db4b086"
+    },
+    "plate16_ch_rail_06_32.jpg": {
+      "bytes": 745716,
+      "sha256": "acdb6740f976349e1108aae1429c134177e9a56324271d66616666bf5441185b"
+    },
+    "plate16_ch_rail_07_32.jpg": {
+      "bytes": 1058567,
+      "sha256": "dd629d9d0b7e8f2d51a21978263349ddead50c62713dc71b4b0cb57dad756478"
+    },
+    "plate16_ch_rail_08_32.jpg": {
+      "bytes": 849394,
+      "sha256": "61a285cec29398548c9f6b79c922382123905e59d8f37aa7c02c6e7f7f99f53b"
+    },
+    "plate16_ch_rail_09_31.jpg": {
+      "bytes": 663283,
+      "sha256": "f1d790cd6aeda068a6f8dd4c2a87bfa2658c1d8413c8ec17900b9093f343b977"
+    },
+    "plate16_ch_rail_10_32.jpg": {
+      "bytes": 861943,
+      "sha256": "49fbb25fbf30086620468f697fa09a64e66db27ba126d25e8e27549d21ccbde4"
+    },
+    "plate16_ch_taierzhuang_01_30.jpg": {
+      "bytes": 958538,
+      "sha256": "2409405f8b33ef79a1598e15cc69a2e6e4dd34fd59456dfe853bda6eaf2f7c40"
+    },
+    "plate16_ch_taierzhuang_02_30.jpg": {
+      "bytes": 866360,
+      "sha256": "3b3a96dff6c2f470a8bba6b641973377657a69cc15c4147c76934b1c25c6966d"
+    },
+    "plate16_ch_taierzhuang_03_30.jpg": {
+      "bytes": 865337,
+      "sha256": "eb0b382ea3abf6ec2da0049bf9b78d74c06cf882064f975224f99fe741c5e3c6"
+    },
+    "plate16_ch_taierzhuang_04_30.jpg": {
+      "bytes": 932815,
+      "sha256": "b82c5df9107d7c9f56526ee2f3428f9b015f367567390921e4357af1f1701c69"
+    },
+    "plate16_ch_taierzhuang_05_30.jpg": {
+      "bytes": 880836,
+      "sha256": "376908f25e0d23aeae6735cdb081ed1b2f75e99764df6c3464395a724d538c03"
+    },
+    "plate16_ch_taierzhuang_06_30.jpg": {
+      "bytes": 786717,
+      "sha256": "1a05ab8f66445df6fe635e65757413853b426843a71ac70133f586c0815233a8"
+    },
+    "plate16_ch_taierzhuang_07_30.jpg": {
+      "bytes": 848563,
+      "sha256": "ad2c850682c2d026cc54527fe9291fdcdd3bde129390a54e3d9c4deeb5947d4d"
+    },
+    "plate16_ch_taierzhuang_08_30.jpg": {
+      "bytes": 678751,
+      "sha256": "b1216ad46b05a429c378f21a57e7e1bbd9f08f735ffa4345f5e674dc515f1b97"
+    },
+    "plate16_ch_taierzhuang_09_30.jpg": {
+      "bytes": 716591,
+      "sha256": "0d7898591513ba60610fc6cadd890d7600eb89474a76ed285de5018870040ca4"
+    },
+    "plate16_ch_taierzhuang_10_30.jpg": {
+      "bytes": 895909,
+      "sha256": "639121eb20eaea8b3ecf3d70759ee32170a2cbe639ed57bc5e1067514c95bb35"
+    },
+    "plate16_ch_wuhan_01_32.jpg": {
+      "bytes": 817106,
+      "sha256": "4bed2151fbf3de5f5ab6e323ae8dc8b1a2edc46c953f5219548c2e17d98f5f12"
+    },
+    "plate16_ch_wuhan_02_32.jpg": {
+      "bytes": 624966,
+      "sha256": "19041b17064840ec78605859dec4b4ed891fe5edf36e0e93b784b7c22cb510b2"
+    },
+    "plate16_ch_wuhan_03_32.jpg": {
+      "bytes": 1018418,
+      "sha256": "0a9cb089ba6c8f2286415e8a42d73f30aa2334caa59f0013c7a0b1588a5f1d81"
+    },
+    "plate16_ch_wuhan_04_32.jpg": {
+      "bytes": 798474,
+      "sha256": "a0a75189d6aec0dbf57f35d60330e0203ed1f8e2cd14c3711484783051e5486f"
+    },
+    "plate16_ch_wuhan_05_32.jpg": {
+      "bytes": 923317,
+      "sha256": "89d27a0b2413f239ae9a65b717e037c26b8ca7545027b4b22c4c461605173bfd"
+    },
+    "plate16_ch_wuhan_06_32.jpg": {
+      "bytes": 927688,
+      "sha256": "9ea32b44009f4e2c3bc6193e40e236d4e246224946e2861a52c0979f4f9916b4"
+    },
+    "plate16_ch_wuhan_07_32.jpg": {
+      "bytes": 847532,
+      "sha256": "ea1a29f5a2a340148ebf3a8824417081f1c7c67e4714c13ec988bdeaa1bdaa52"
+    },
+    "plate16_ch_wuhan_08_32.jpg": {
+      "bytes": 855677,
+      "sha256": "69218cbff249ff9ac1d59b24849dbfbef25ecd4eedb6e34f358cfa203a8a746a"
+    },
+    "plate16_ch_wuhan_09_32.jpg": {
+      "bytes": 675710,
+      "sha256": "dbd3f4f773adc858bc8699eb542cad01583ef96c09ee50f3c87f9f01afad30af"
+    },
+    "plate16_ch_wuhan_10_32.jpg": {
+      "bytes": 741019,
+      "sha256": "b2698482ad4b6e4a451490e988c2d4d7136606f27edc87221f0d5ff2509bf431"
+    },
+    "plate16_sihang.jpg": {
+      "bytes": 678234,
+      "sha256": "9863dfa9df047216225b5cee0825cfc43e0bf424fe0c8099a261c70a5a1ec5b3"
+    },
+    "portrait13_0.jpg": {
+      "bytes": 1314105,
+      "sha256": "215e5313978c499d6ede8561b6466664298c91df2048c7eb335216eab1047d37"
+    },
+    "portrait13_1.jpg": {
+      "bytes": 1151825,
+      "sha256": "df2669749e1720711b6bffca33b58e280350256a54408e35133ea6280a06317f"
+    },
+    "portrait13_2.jpg": {
+      "bytes": 1102156,
+      "sha256": "ef05346bc55dd36e67b564d12423a7457cd36d19870101e3d0a3925a7d60a3eb"
+    },
+    "portrait13_allies.jpg": {
+      "bytes": 653629,
+      "sha256": "1e325b49d4eb6ec29c1455fa8cbde150d81e7e7d41034648a70804b25a52da3a"
+    },
+    "portrait13_front22.png": {
+      "bytes": 2571074,
+      "sha256": "ad40f83c6f6651b6c238dd6a76da98f8951f33e4bcb5141974ce0fa754af5b09"
+    },
+    "portrait13_front24.png": {
+      "bytes": 2563930,
+      "sha256": "fb8e1e98dadfecca01baf4f6533ee4b8b4f4a0cd75e5c3ddc415330eef9d2b87"
+    },
+    "portrait26_0.png": {
+      "bytes": 2680032,
+      "sha256": "31b629d305078b570e812e41347f7110623b3e8698a8839dd15e17a4e1327525"
+    },
+    "portrait26_1.png": {
+      "bytes": 2724895,
+      "sha256": "76f8aadb4215eb31b23db1c6162818218345396a1aeb95a187f2423fdf40571d"
+    },
+    "portrait26_2.png": {
+      "bytes": 2725512,
+      "sha256": "10968b6c35f2f8309710da1edebc81ec312f8d6ef05e7fdb8561fe9df81b8a39"
+    },
+    "portrait26_3.png": {
+      "bytes": 2707189,
+      "sha256": "49f8304860dbfd67b6f75be380a1261bb85516eb7a2723de80ab0125de137c28"
+    },
+    "portrait26_4.png": {
+      "bytes": 2731655,
+      "sha256": "4eb76674bb4fa5142e01ea8ab948b80106c3b5199dfc0545ce229ae985dfcceb"
+    },
+    "portrait26_5.png": {
+      "bytes": 2722398,
+      "sha256": "55ec7088a8d07f9dd92020583f71de4d844189ab0c0d674befef191ed1b47f85"
+    },
+    "portrait26_6.png": {
+      "bytes": 2798149,
+      "sha256": "ec00f5ac5a3a642018a9d8c730a102ef94842f522d1ada87657ed117aa828705"
+    },
+    "portrait26_7.png": {
+      "bytes": 2687938,
+      "sha256": "6b906856dbfdf8eeeeb21b915c965b4719684bc8eff45f8761b1e3efcbb92632"
+    },
+    "portrait27_0.png": {
+      "bytes": 2678293,
+      "sha256": "9e3166fa86c5d0240f8720bbc81a50ae52f78345d0a42e22de64c33758eedd8f"
+    },
+    "portrait27_1.png": {
+      "bytes": 2706329,
+      "sha256": "8ef53dc4e7bdce00d0c293faf31fb391e161a48dcb28eeb2c861ef1683dab5f1"
+    },
+    "portrait27_2.png": {
+      "bytes": 2700337,
+      "sha256": "743da22e7749faea9a115617f38dcc0700cdf44ebc50c8216d434ebe86f7cba9"
+    },
+    "portrait27_3.png": {
+      "bytes": 2626061,
+      "sha256": "52aef7e565a25c88fc866aed608a011fbeea420858ebb6fe4fd78fa4cb40b040"
+    },
+    "portrait27_4.png": {
+      "bytes": 2649256,
+      "sha256": "bb0dd89189842f577d8be97e5a72a24be5a904351019b9e40a1a891acee1df7e"
+    },
+    "post29.mesh": {
+      "bytes": 1655640,
+      "sha256": "10d7489247a7a5b7de61bee0f863f9f15aa3a75d333e98ac7ff714f615b36c84"
+    },
+    "props.mesh": {
+      "bytes": 3815072,
+      "sha256": "70c0c0a194f0dd921636bb9ebc571ed6fd3fe500edc960c31b603dc76dd70508"
+    },
+    "quay30.mesh": {
+      "bytes": 3762400,
+      "sha256": "2ae9a97130af03104de8e3456e32736bd8b98c646b6a66bce70dcee451fdb578"
+    },
+    "railway29.mesh": {
+      "bytes": 7480892,
+      "sha256": "beb824523fb9366fd8819e3272eb88fff6511947cd4f772f3904d12fa6e6ffae"
+    },
+    "ranks.mesh": {
+      "bytes": 44399390,
+      "sha256": "0336233fad7d7c68242420e2f78d2a73188ae038e8096365b0ab81f2e73340dd"
+    },
+    "rear27.mesh": {
+      "bytes": 5144272,
+      "sha256": "b14ed2fe7f3b89b6620eb64b2293d846f50733ef277e12e496d21ff74e3d19ac"
+    },
+    "recruits.mesh": {
+      "bytes": 59038014,
+      "sha256": "59b10048caa968f6e76b2f2e074bfc07186476b068c7dbd7ec68aa0066ac7cd4"
+    },
+    "reed29_Diffuse.png": {
+      "bytes": 4242401,
+      "sha256": "e1f19332dfa6c734e89aeba7db563fdcaada568e2b5ee086b8e6343f581ecdd1"
+    },
+    "ridge27_bund.png": {
+      "bytes": 1967142,
+      "sha256": "ca2af526401850d9f8efa08dec6b1b6ee01d5fea6fda2930b145d1135ec697ca"
+    },
+    "ridge27_canal.png": {
+      "bytes": 2576919,
+      "sha256": "667d97934d1e3acc8073830c1e8981a1e952b2359f32d454de4733421f1f7c03"
+    },
+    "ridge27_frost.png": {
+      "bytes": 2489918,
+      "sha256": "c92ddcb7fac065b7362df5eda8dbb18c3f21460934bd050e066af432d84d33ea"
+    },
+    "ridge27_hankou.png": {
+      "bytes": 1792354,
+      "sha256": "3f8cfb6ea1fad0d15463013765e0d65af7d1ac30a96e141788e9dbddcce8977b"
+    },
+    "ridge27_hehai.png": {
+      "bytes": 1924027,
+      "sha256": "a8391de4e3ea342879f0a99c6e990d982b170b3e5f07946119ee1d6869869abf"
+    },
+    "ridge27_hunan.png": {
+      "bytes": 2377970,
+      "sha256": "90da98d944f19de6c676026df76fd2ce9b828e9a36bd3785733654e09848362d"
+    },
+    "ridge27_taiping.png": {
+      "bytes": 2540835,
+      "sha256": "05991fc41a11e48a52a4ff48a2f4106bf91af70f83bc892fe6975549193b1638"
+    },
+    "ridge27_water.png": {
+      "bytes": 2289609,
+      "sha256": "d6555a2f7e580ade34c77f114cb12f5a872c75cd5beb778eb9513f4d44fc44c3"
+    },
+    "ridge27_yue.png": {
+      "bytes": 2223978,
+      "sha256": "2a47f0cabe08b4c1ad346041000c4d506603d7e3ed3d8d0576a0c5cc7b53b5a9"
+    },
+    "rime29_Diffuse.png": {
+      "bytes": 3068245,
+      "sha256": "fa2a69a1e1e3af74322449e1154fef5abb8b466cc6c70c5858973d741187a187"
+    },
+    "rock29_Diffuse.png": {
+      "bytes": 4195665,
+      "sha256": "4df95c990b641397d042bc65215590ebad06a11b1d6a1873577526532ad3b13b"
+    },
+    "room.mp3": {
+      "bytes": 778340,
+      "sha256": "97e5947232898882c9eb3b946292de4ef794b5869f7df8d34def7ba60cf38850"
+    },
+    "rubble_Diffuse.jpg": {
+      "bytes": 3004880,
+      "sha256": "81a931b8cf6d448f030ea21cd2089dc492cd560ce0508e651c8d7c28dab23b91"
+    },
+    "rubble_nor_gl.jpg": {
+      "bytes": 4259793,
+      "sha256": "21746eb946263d95c9909bccd8b87e87b5ae954f91be97425d76d55d66898201"
+    },
+    "rubble_Rough.jpg": {
+      "bytes": 380186,
+      "sha256": "b96f0bbfdde0bb9058e3e2a7566a852f0ce40b159835538bdbe3f6b565a19238"
+    },
+    "setts27_Diffuse.png": {
+      "bytes": 4011042,
+      "sha256": "4502abfe4c4c16ba12a03461e157653d5cf20f83f3337543ce07ffdc8c28cdda"
+    },
+    "silt27_Diffuse.png": {
+      "bytes": 4033456,
+      "sha256": "d1d4f343675b9abbda098b9af7f864057e61b10d96017fbdec8adc71241418e0"
+    },
+    "skiff30.mesh": {
+      "bytes": 489272,
+      "sha256": "3c5051f298349da0b48db357e3e7e4c51dd2e04e8a2e85e496f8ed1e598ae587"
+    },
+    "sky.png": {
+      "bytes": 1740482,
+      "sha256": "04a6c25eb1b8bd370ee3a2c13d133f6c80aad4bbb5dbf8203ba1ae5d66e2f4eb"
+    },
+    "spalls.mesh": {
+      "bytes": 132416,
+      "sha256": "d794791b7ad8343ffc60cd549542dfed27216409d33e1756026eede98ef951e6"
+    },
+    "support26.mesh": {
+      "bytes": 50253152,
+      "sha256": "9c2466785797d771e02c5949e46f7ea721ea9ae9e42758e1d968dae8817b0892"
+    },
+    "support27.mesh": {
+      "bytes": 31453464,
+      "sha256": "986d53fe2ac6ffa10ade131aaeaa4e23746f0ced243c43d4d4a278010ee71308"
+    },
+    "teller22_bridge.mp3": {
+      "bytes": 477044,
+      "sha256": "c77096d35c112a964a2c4645c4a8af4d563db439ebd28185538dc900b18557fe"
+    },
+    "teller22_changsha.mp3": {
+      "bytes": 1006172,
+      "sha256": "e5f372006d8cb2cfac75ff3f90675ec7f7ef71245889ffdd75aeeece150b1f40"
+    },
+    "teller22_dujiang.mp3": {
+      "bytes": 849476,
+      "sha256": "1a6455fea7b21cff23aa340a79d8a7ae030eaaf216fea6d2a806a3270b2baf94"
+    },
+    "teller22_huai.mp3": {
+      "bytes": 835124,
+      "sha256": "2e47c0ed8e14e6bdc78422e4b13f126953bd2fce543c893853ac9e2eaf454a7f"
+    },
+    "teller22_jiangqiao.mp3": {
+      "bytes": 467852,
+      "sha256": "34903ea61c5a10ce478138dab162781eb2d46caaf250d0d97393a68ea1946db9"
+    },
+    "teller22_liaoshen.mp3": {
+      "bytes": 909140,
+      "sha256": "2cf54f7e369f0e7b87a1289950769daabd6d7e603a12bda737a62b3764e03384"
+    },
+    "teller22_luodian.mp3": {
+      "bytes": 825476,
+      "sha256": "f59b6ae87d25b674bb7c1091ceba18daedad6e30c280d1d6959ece43eb0b0875"
+    },
+    "teller22_pingjin.mp3": {
+      "bytes": 1100876,
+      "sha256": "42f317854ff20080acfc174b195cfe9f12bcc7ae05615e9ac531a979aac55857"
+    },
+    "teller22_rail.mp3": {
+      "bytes": 820412,
+      "sha256": "34a8d2c8412b142e7219675de12a822994717a2c26611e7d1054f08d85c7852f"
+    },
+    "teller22_taierzhuang.mp3": {
+      "bytes": 825188,
+      "sha256": "40231992b4b8509f99ea6978eb92c42a9468d9552252defed98524a160430463"
+    },
+    "teller22_wuhan.mp3": {
+      "bytes": 935132,
+      "sha256": "ee24097c3e6db3a0b06f4a5fa7014aee73e119a836cb02f3f401a41f13b69c8e"
+    },
+    "teller24_hengyang.mp3": {
+      "bytes": 1085228,
+      "sha256": "0f2a2b39b49cb8ff1558628462ea5ba5042b381699b38b8702d5d590d9566416"
+    },
+    "theme.mp3": {
+      "bytes": 842060,
+      "sha256": "edd8b707e8cace53394cba6ee1fd6d7c9eaa2c27dcf80454d828d797f9181d1f"
+    },
+    "timber30_Diffuse.png": {
+      "bytes": 3383932,
+      "sha256": "5da50b007347b5b1b5e750372487e1168c4b7d624fc35c1736e8365b8277b928"
+    },
+    "title.png": {
+      "bytes": 2036973,
+      "sha256": "160d1021bb739e6cf60735bae73f12f4b1cdb8190d0015b3fabffec954fec570"
+    },
+    "transport12.mesh": {
+      "bytes": 31242240,
+      "sha256": "88b16159a23e01b00339478cdc8e660cfbd5cd07dbd2d724ac0762d2b5b14553"
+    },
+    "twill_Diffuse.jpg": {
+      "bytes": 4042147,
+      "sha256": "6926a6f3e2e494e9890f27bf30e53af50452b2e2eb46e7dbeb049f3723806be9"
+    },
+    "twill_nor_gl.jpg": {
+      "bytes": 4194587,
+      "sha256": "f1bba15943f13dc93069374868e47f638ee5832543d340c1ef8aa9619e4c051a"
+    },
+    "twill_Rough.jpg": {
+      "bytes": 939925,
+      "sha256": "7b34c730688e15ea459632cd24037c911056538dfcf3e6c5b7bbdf4e3bf3e9d4"
+    },
+    "verge27_Diffuse.png": {
+      "bytes": 4348556,
+      "sha256": "3ff085ffb7c45bdc91c50c1bd39f4b0f123356ba51f3e64b2c3f1e62a29f71bf"
+    },
+    "village31.mesh": {
+      "bytes": 2219860,
+      "sha256": "61b2ad9463d8a22abd5345f9cab67f22e494338092b3c4bc2aa30f6d6748b627"
+    },
+    "wall_Diffuse.jpg": {
+      "bytes": 2416133,
+      "sha256": "c37f3d6b3f1ef99b4053cbb9629bffb0f938cc40d726f70acb80e309dbb3882f"
+    },
+    "wall_nor_gl.jpg": {
+      "bytes": 3110818,
+      "sha256": "87a9aec54c2d20ea283be1c296d1d50289ad726f59ac9e3171cc27694f47885c"
+    },
+    "wall_Rough.jpg": {
+      "bytes": 394808,
+      "sha256": "42e9f0116b73de76804801576d92e05f8c47b4ab664ccd0059e6947330b4455a"
+    },
+    "weapon_walnut.png": {
+      "bytes": 2646578,
+      "sha256": "535193ad043f6abddda451e9327ed368020c113b9e90efdd01bb7beab1089328"
+    },
+    "wooden30.mesh": {
+      "bytes": 1814964,
+      "sha256": "bebda62a0a4a54b5ae64c12692daa0ebb6ca3d7f8d2c7918d71cb1c553d3f753"
+    },
+    "wood_Diffuse.jpg": {
+      "bytes": 2223327,
+      "sha256": "0bd2b3195db9b54d55aa0f842801220ec5e1d389f5fc1e670b378bdaca3f8e7b"
+    },
+    "wood_nor_gl.jpg": {
+      "bytes": 2520021,
+      "sha256": "b75cb1e989407e442c3255f3e05ea8c40162c0e5dc2efc9ef2515fce61319194"
+    },
+    "wood_Rough.jpg": {
+      "bytes": 195056,
+      "sha256": "4e9ea9962a7e8b69057937e6723c4b0134b949c1ee5cdb5f3687a54113027b09"
+    },
+    "xiang31.mesh": {
+      "bytes": 3052964,
+      "sha256": "68066683bc27273d1ee98779e0e9ccdf70d30bb837279df49d12ec7d9ffc3526"
+    },
+    "yards28.mesh": {
+      "bytes": 3881936,
+      "sha256": "c11552d2aaadd51abd400240a2fbcc3b896ba56490e9bd6646a42bfe21bc7357"
+    },
+    "zhou10.mp3": {
+      "bytes": 2037932,
+      "sha256": "330394c9ae6f48b00884b1f8d20984a58b4eb3e018bfabeae75fdabb16f67df7"
+    },
+    "zhouface.png": {
+      "bytes": 2504845,
+      "sha256": "5610d445f67d9b4ae7912fade2e8ce36c7a018a3715f0f4b51b6faf7d08f25ea"
+    },
+    "districtLight33.mesh": {
+      "bytes": 337107788,
+      "sha256": "7feb38d9f6c1dd7a6000188e11a597cf789e6e426cab7c74bb8e68a95ca119f9"
+    }
+  }
+}

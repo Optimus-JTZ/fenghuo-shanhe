@@ -1,0 +1,17 @@
+/node_modules/
+/assets/
+/.cache/
+/dist/
+/tools/lighting33.json
+/tools/census19.json
+*.blend
+*.blend[0-9]
+*.zip
+*.asar
+*.exe
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+__pycache__/

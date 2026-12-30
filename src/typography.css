@@ -1,0 +1,70 @@
+/* Local faces stay on the computer. Every style also has a packaged fallback. */
+@font-face{font-family:LocalPing;src:local("PingFang SC Regular"),local("苹方 常规");font-weight:100 469;font-display:swap}
+@font-face{font-family:LocalPing;src:local("PingFang SC Medium"),local("苹方 中等");font-weight:470 639;font-display:swap}
+@font-face{font-family:LocalPing;src:local("PingFang SC Bold"),local("苹方 粗体");font-weight:640 769;font-display:swap}
+@font-face{font-family:LocalPing;src:local("PingFang SC Heavy"),local("苹方 特粗");font-weight:770 1000;font-display:swap}
+@font-face{font-family:LocalRound;src:local("迷你简准圆"),local("JZunYuan");font-weight:100 480;font-display:swap}
+@font-face{font-family:LocalRound;src:local("迷你简粗圆"),local("JCuYuan");font-weight:481 669;font-display:swap}
+@font-face{font-family:LocalRound;src:local("迷你简特圆"),local("GBYenRound-Heavy");font-weight:670 1000;font-display:swap}
+[data-type]{
+  --ui:LocalPing,"PingFang SC",Interface,"Microsoft YaHei",sans-serif;
+  --title:var(--ui);--number:"Segoe UI Variable Display","Segoe UI",LocalPing,Interface,sans-serif;
+  --title-weight:700;--track:.045em;--caption-weight:500;--caption-track:.025em;--numeric-weight:600;
+  --title-color:#f8f6ef;--title-scale:1;--accent:#eec685;--caption-ink:#fffefa;
+  --caption-bg:linear-gradient(90deg,transparent,#070e13cb 9%,#070e13cb 91%,transparent);
+  font-family:var(--ui)
+}
+[data-type="b"]{
+  --ui:"Segoe UI",LocalRound,LocalPing,Interface,sans-serif;
+  --title:LocalRound,LocalPing,Interface,sans-serif;
+  --title-weight:600;--track:.055em;--caption-weight:525;--caption-track:.045em;
+  --number:"Trebuchet MS",LocalRound,Interface,sans-serif;--numeric-weight:700;
+  --title-color:#fff3d6;--caption-ink:#fffbef;--accent:#ffcd91;
+  --caption-bg:#121415a6
+}
+[data-type="c"]{
+  --title:LocalPing,"PingFang SC",Interface,sans-serif;
+  --number:"Segoe UI Light","Segoe UI",Interface,sans-serif;
+  --title-weight:470;--track:.18em;--caption-weight:410;--caption-track:.080em;--numeric-weight:300;
+  --title-scale:.90;--accent:#f1d49f;--caption-bg:linear-gradient(90deg,transparent,#0007 25%,#0007 75%,transparent)
+}
+[data-type="d"]{
+  --ui:Interface,"Microsoft YaHei",sans-serif;--title:Interface,"Microsoft YaHei",sans-serif;
+  --number:Figures,Interface,sans-serif;--title-weight:895;--track:-.025em;--caption-weight:645;
+  --title-color:#f6e9cc;--caption-track:.022em;--accent:#f2b467;
+  --caption-bg:linear-gradient(90deg,#0b0d11d9,#0b0e10b0)
+}
+[data-type] h1,[data-type] #showtime h2{font-family:var(--title);font-weight:var(--title-weight);letter-spacing:var(--track);color:var(--title-color)}
+[data-type] h1{font-size:calc(var(--title-scale)*min(8.5vw,15.7vh))}
+[data-type] h2,[data-type] .brand{font-weight:var(--title-weight)}
+[data-type] #sub,[data-type] .sample{font-family:var(--ui);font-weight:var(--caption-weight);letter-spacing:var(--caption-track);color:var(--caption-ink);background:var(--caption-bg)}
+[data-type] #sub strong,[data-type] .sample strong{color:var(--accent)}
+[data-type] #clip,[data-type] #reserve,[data-type] .tag time,[data-type] #progress,[data-type] #heading{font-family:var(--number);font-weight:var(--numeric-weight);font-variant-numeric:tabular-nums}
+[data-type="b"] :is(#sub,.sample){border-radius:.6em;padding-inline:1em}
+[data-type="b"] kbd{border-radius:.42em}
+[data-type="c"] :is(#sub,.sample){flex-direction:column;align-items:center;gap:.12em;text-shadow:0 1px 4px #000,0 0 12px #080b0e}
+[data-type="c"] :is(#sub,.sample) strong{font-weight:500;font-size:.78em;letter-spacing:.21em;text-indent:.21em}
+[data-type="c"] :is(#sub,.sample) strong:after{display:none}
+[data-type="c"] .brief{font-weight:435;letter-spacing:.12em}
+[data-type="d"] :is(#sub,.sample){border-left:.15em solid var(--accent);padding-inline:.96em}
+[data-type="d"] .brief{font-weight:700}
+[data-type="d"] h1{transform:skew(-4deg);transform-origin:0 100%}
+[data-type="d"] #clip{font-size:2.98em}
+[data-type="a"] #clip,[data-type="b"] #clip{letter-spacing:-.045em}
+/* The main credit is a hand-directed, distressed four-character graphic.
+   Text remains the accessible name. Never apply damage to body or HUD. */
+html[data-type] #home .chapterMark{
+  color:transparent;text-shadow:none;transform:none;
+  background:url("__MARK__") no-repeat left center/contain;
+  font-size:min(9.04vw,15.6vh);width:4.08em;height:1.33em;line-height:1.33;
+  white-space:nowrap;overflow:hidden;letter-spacing:0;
+  margin:.07em 0 .098em -.06em;
+  filter:drop-shadow(0 .025em .025em #06060773)
+}
+html[data-type] :is(#showtime,#dead,#pause,#end) h2{
+  font-family:Interface,sans-serif;font-weight:875;
+  letter-spacing:.047em;line-height:1.27;
+  color:#f2e5cd;text-shadow:none;width:max-content;
+  mask-image:var(--weathered);mask-size:6em 1.32em;
+}
+

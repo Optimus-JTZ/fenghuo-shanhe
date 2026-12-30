@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' data:">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>烽火山河 · 1931—1949</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<canvas id="world"></canvas>
+<section id="arriving27" aria-live="polite" hidden>
+  <div id="journeyArt27"></div><div class="arrival27">
+    <small id="where27"></small><h2 id="chapter27"></h2><p id="line27"></p>
+    <div><span id="progress27"></span><b id="phase27"></b></div>
+  </div>
+</section>
+<canvas id="lastFrame11"></canvas>
+<div id="blood" hidden></div>
+<div id="stats" hidden></div>
+<section id="hud" hidden>
+  <canvas id="stub29" width="1536" height="1002" aria-label="行李房寄存票" role="img" hidden></canvas>
+  <canvas id="plan28" aria-label="战地略图" role="img" hidden></canvas>
+  <aside id="orders11" hidden></aside>
+  <aside id="task27" aria-live="polite" hidden></aside>
+  <aside id="observation28" aria-live="polite" hidden><small></small><b></b><p></p><footer></footer></aside>
+  <div id="memory11" hidden></div>
+  <div id="mission"><div id="stage"></div><div class="brief"><i></i><span id="objective"></span><span id="progress"></span></div></div>
+  <div id="compass"><span></span><b id="heading"></b></div>
+  <div id="guide"><i></i><span></span></div>
+  <div id="spot"></div>
+  <div id="reticle"><b></b><b></b><b></b><b></b><i></i></div><div id="hitmark"></div>
+  <div id="direction" hidden></div>
+  <div id="interact"></div>
+  <div id="sub"></div>
+  <div id="health"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 2h4v6h6v4h-6v6H8v-6H2V8h6z"/></svg><div><i></i></div><span></span></div>
+  <div id="ammo">
+    <div class="grenade"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m18 3 11 6-5 10-3-1-7 11-4-2 6-12-3-2z" fill="currentColor"/><path d="m16 9 9 5M17 6l10 5" stroke="#15191c" stroke-width="1.5"/></svg><span id="gren"></span></div>
+    <div id="rounds"></div><strong id="clip"></strong><small id="reserve"></small><p>中正式步枪</p>
+  </div>
+  <div id="duty15" hidden></div><div id="tips"></div><div id="note"></div>
+</section>
+<div id="showtime" hidden><span></span><h2></h2><p></p></div>
+<div id="fade"></div>
+<main id="main">
+  <div id="cover"></div>
+  <div id="grain"></div>
+  <div id="top">
+    <div class="brand"><svg width="38" height="33" viewBox="0 0 38 33" fill="currentColor" aria-hidden="true"><path d="M0 30L7 5L11 2L5 30ZM8 31L15 3L19 2L13 29ZM16 29L24 4L28 2L21 31ZM25 30L32 4L37 2L30 31Z"/></svg>烽火山河</div>
+    <div class="actions"><button id="music" aria-label="切换声音"><svg width="22" height="20" viewBox="0 0 24 20" stroke="currentColor" stroke-width="2"><path d="M2 7v6M7 4v12M12 1v18M17 5v10M22 7v6"/></svg><span></span></button>
+    <button id="full" aria-label="切换全屏" title="全屏"><svg width="22" height="20" viewBox="0 0 24 20" stroke="currentColor" fill="none" stroke-width="1.6"><path d="M2 8V2h7m6 0h7v6m0 4v6h-7m-6 0H2v-6"/></svg></button></div>
+  </div>
+  <div id="home" class="sheet">
+    <div class="meta"><i></i> 单人战役 <em></em> 一九三一　—　一九四九</div>
+    <h1 class="mainTitle18">烽火山河</h1>
+    <div class="tag"><time>1931 — 1949</time><em></em>从嫩江到长江</div>
+    <nav class="campaignNav">
+      <button id="journey18" class="playItem" disabled>从江桥出发</button>
+      <button id="selectFront" data-go="fronts15" disabled>战役年表</button>
+      <button id="continue" class="playItem" hidden>继续战役</button>
+      <button id="start" class="playItem" disabled>正在装填</button>
+      <button id="sortie" disabled>街巷出击</button>
+      <button id="chapterOpen" data-go="selectChapter" disabled>仓库章节</button>
+      <button data-go="journal">战地手记</button>
+      <button id="collapse16" disabled>建筑试验场</button>
+      <button data-go="settings">操作与设置</button>
+      <button id="quit">退出游戏</button>
+    </nav>
+  </div>
+  <div id="passage18" class="sheet" hidden>
+    <div id="picture18"></div>
+    <article>
+      <div class="meta"><i></i><span id="part18"></span><em></em><span id="place18"></span></div>
+      <h2 id="head18"></h2>
+      <p id="note18"></p>
+      <blockquote id="memo18"></blockquote>
+      <div id="voice18"></div>
+      <div class="row"><button id="enter18" class="mainbtn">进入</button><button id="back18" class="linebtn">返回</button></div>
+    </article>
+  </div>
+  <section id="roll23" class="sheet" aria-label="回望来路" hidden>
+    <div id="panorama23"></div>
+    <header><div class="meta"><i></i> 回望来路 <em></em> 人物与往事</div>
+      <div id="choose23">
+        <button id="prev23" aria-label="上一幕">←</button><b id="route23"></b><button id="next23" aria-label="下一幕">→</button>
+      </div>
+    </header>
+    <div id="notes23">
+      <nav id="steps23" aria-label="章节记录"></nav>
+      <article id="read23">
+        <div class="date23"><span id="date23"></span><span id="progress23"></span></div>
+        <h2 id="title23"></h2>
+        <div id="body23"></div>
+        <div class="audio23"><span id="count23"></span><button id="play23">从头听</button></div>
+        <div id="tape23"></div>
+      </article>
+    </div>
+    <footer><button id="return23" class="linebtn">返回</button><small>← →　切换战役　　 ↑ ↓　翻页　　 空格　播放或停止　　 Esc　返回</small></footer>
+  </section>
+  <div id="fronts15" class="sheet" hidden>
+    <div class="meta"><i></i>战役年表<em></em>一九三一　—　一九四九<button id="recall23">回望来路　↗</button><button id="bookOpen19">拾得手记　↗</button></div>
+    <div class="sector16">
+      <nav id="chronicle16" aria-label="战役"></nav>
+      <article>
+        <nav id="sections17" aria-label="战役内行动"></nav>
+        <div id="plate16"><small id="date16"></small><h2 id="theatre16"></h2></div>
+        <p id="story16"></p>
+        <nav id="legs16" aria-label="章节"></nav>
+        <b id="start16"></b><p id="opening16"></p>
+        <div id="go16"><button id="resume16" class="mainbtn" hidden>继续</button></div>
+      </article>
+    </div>
+    <div class="foot16"><button class="linebtn" data-go="home">返回标题</button><span id="save16"></span></div>
+  </div>
+  <div id="frontDone" class="sheet read" hidden>
+    <div class="meta"><i></i>烽火山河<em></em>本幕完</div>
+    <h2 id="frontWon"></h2><blockquote id="spoken22" hidden></blockquote><p id="frontCoda"></p><p id="frontCount"></p><button id="readEnd23" class="backPage23">重听本幕　↗</button>
+    <div class="row"><button class="mainbtn" id="next17" hidden></button><button class="linebtn" data-go="fronts15">战役年表</button><button class="linebtn" data-go="home">返回标题</button></div>
+  </div>
+  <div id="selectChapter" class="sheet" hidden>
+    <div class="meta"><i></i>选择章节<em></em>完整战役</div>
+    <div class="chapterBoard">
+      <nav id="episodeList" aria-label="章节列表"></nav>
+      <article class="episodePreview" aria-live="polite">
+        <div id="episodeMeta"></div>
+        <h2 id="episodeTitle"></h2>
+        <p id="episodeText"></p>
+        <p id="episodeGoal"></p>
+        <div id="letterSetup" hidden>
+          <div class="letterBar"><strong>家书回忆</strong><button data-letter="1">窗缝</button><button data-letter="2">铁盒</button></div>
+          <p id="letterQuote"></p>
+        </div>
+        <div class="chapterRule"></div>
+        <div class="episodeCount"><strong id="episodeIndex">01</strong><span>／ 09</span></div>
+      </article>
+    </div>
+    <div class="chapterControls">
+      <button class="linebtn" id="chapterBack">返回</button>
+      <div class="chapterKeys"><kbd>↑</kbd> <kbd>↓</kbd> 选章 <span><kbd>←</kbd> <kbd>→</kbd> 选信</span></div>
+      <small>进入后将替换当前检查点</small>
+      <button class="mainbtn" id="beginChapter" disabled>进入本章</button>
+    </div>
+  </div>
+  <div id="papers19" class="sheet" hidden>
+    <div class="meta"><i></i><span id="bookName27">拾得手记</span><em></em>战地拾遗　·　虚构书信与物件<span id="count19"></span></div>
+    <div id="columns19">
+      <nav id="index19" aria-label="拾得目录"></nav>
+      <article id="folio19">
+        <div id="archiveSource19"></div>
+        <h2 id="archiveTitle19"></h2>
+        <p id="page19"></p>
+        <div id="stamp19"></div>
+        <p id="reply19"></p>
+      </article>
+    </div>
+    <div class="foot16"><button id="bookReturn19" class="linebtn">返回</button><button id="swapBook27" class="linebtn">Y　街坊托付</button><small>↑ ↓　翻页　　　Esc　返回　　</small></div>
+  </div>
+  <div id="pause" class="sheet" hidden>
+    <div class="meta"><i></i><span id="currentTitle19">四行仓库</span></div>
+    <h2>战役暂停</h2>
+    <p id="current"></p>
+    <div class="row"><button id="resume" class="mainbtn">继续战斗</button><button id="retry" class="linebtn">重回检查点</button></div>
+    <div class="row"><button data-go="settings">操作与设置</button><b>／</b><button id="open23">回望来路</button><b>／</b><button id="bookPause19">拾得手记</button><b>／</b><button data-go="home">返回标题</button></div>
+  </div>
+  <div id="dead" class="sheet" hidden>
+    <div class="meta"><i></i><span id="fallen18">四行仓库</span></div>
+    <h2>你倒在了阵地上</h2>
+    <p>退到掩体后蹲下，稍等片刻就能恢复体力。</p>
+    <div class="row"><button id="revive" class="mainbtn">重回检查点</button><button data-go="home">返回标题</button></div>
+  </div>
+  <div id="journal" class="sheet read" hidden>
+    <div class="meta"><i></i>战地手记<em></em>一九三七年十月</div>
+    <h2>隔河相望</h2>
+    <div class="journalColumns">
+      <div class="journalDates">
+        <p><time>10.26</time>大场失守，主力西撤。深夜，谢晋元率第 88 师第 524 团第 1 营为主的四百二十余名官兵进驻四行仓库，担任掩护。守军对外称有八百人。</p>
+        <p><time>10.27</time>守军用仓内的粮包构筑工事。白天，战斗打响。隔着苏州河，南岸市民看得见北岸的战况，也设法给守军传递消息。</p>
+        <p><time>10.28</time>凌晨，西北角遭到夜袭。入夜后，市民捐助的物资送到了仓库。女童子军杨惠敏冒险送来一面国旗。</p>
+        <p><time>10.29</time>清晨，国旗在仓库楼顶升起。南岸的人群抬起头来，隔河看见了它。</p>
+        <p><time>10.30</time>日军加紧进攻。守军已完成掩护任务，深夜奉命向公共租界撤离。</p>
+        <p><time>10.31</time>凌晨，部队分批撤出，途中在西藏北路、曲阜路一带遭到阻击。进入租界后，守军被解除武装，随后被羁留于胶州路孤军营。</p>
+      </div>
+      <aside>
+        <h3>从一名步枪兵看过去</h3>
+        <p>你扮演沈砚。老周、阿满、沈砚及其对白和家书均为虚构。战役把四昼夜的事件串入这个班的经历。阵地、路线、交火次数和任务次序经过改编。</p>
+        <h3>游玩提示</h3>
+        <p>主菜单「街巷出击」可直接从北门或西侧破口出去。护送时看队伍的位置，拦截攀梯兵。没有敌兵时跟到队伍身边，陪他们走完最后一段。</p>
+        <p>东西两边的楼梯，北段往上走，南段往下走。走到平台绕过扶手再折返。按住 Tab 查看任务层。到达标记后按 <kbd>E</kbd>，有进度条时请保持按住。家书选项会改变结尾的一段回忆。</p>
+        <p>湖北通城曾有官兵补入守仓的一营。阿满说的“真煞火”，是夸人厉害。两位战友的口音和对白为艺术演绎。按 <kbd>Esc</kbd> 可单调对白音量。</p>
+      </aside>
+    </div>
+    <div class="chapterControls">
+      <button class="linebtn back">返回</button>
+      <small>史料参考　上海四行仓库抗战纪念馆《追忆上海四行仓库保卫战》等</small>
+    </div>
+  </div>
+  <div id="settings" class="sheet read" hidden>
+    <h2>操作与设置</h2>
+    <div class="settingsGrid"><div class="adjust">
+    <h3>视角与战斗</h3>
+    <label>普通转向 <input id="sense" type="range" min="5" max="150" step="1"><output></output></label>
+    <label>瞄准转速比例 <input id="aimSense" type="range" min="10" max="100" step="1"><output></output></label>
+    <label>镜头震动 <input id="shake" type="range" min="0" max="100"><output></output></label>
+    <label>战役难度<select id="level"><option value="easy">体验剧情</option><option value="normal">标准</option><option value="hard">老兵</option></select></label>
+    <h3>显示与声音</h3>
+    <label>字体风格<select id="typeStyle"><option value="a">A　简洁圆润</option><option value="b">B　柔和饱满</option><option value="c">C　轻盈留白</option><option value="d">D　硬朗紧凑</option></select></label>
+    <label>字幕大小<input id="captionSize" type="range" min="85" max="150" step="5"><output></output></label>
+    <label>画面亮度 <input id="brightness" type="range" min="65" max="155" step="5"><output></output></label>
+    <label>画面质量<select id="quality"><option value="auto">原生 · 间接光</option><option value="steady">原生 · 实时</option><option value="path">极致 · 路径追踪</option><option value="high">精细</option><option value="low">流畅</option></select></label>
+    <label>对白音量 <input id="voiceMix" type="range" min="0" max="135" step="5"><output></output></label>
+    <label>总音量 <input id="volume" type="range" min="0" max="100"><output></output></label>
+    <div class="sample"><strong>老周</strong><span>听……河那边，他们瞧见了。</span></div>
+    </div><div class="keyPanel">
+    <h3>键鼠操作</h3>
+    <div class="keys">
+      <span>移动 <b><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></b></span>
+      <span>奔跑 / 跳跃 <b><kbd>Shift</kbd><kbd>空格</kbd></b></span>
+      <span>按住蹲伏 / 切换蹲伏 <b><kbd>Ctrl</kbd><kbd>C</kbd></b></span>
+      <span>单发射击 <b>鼠标左键</b></span>
+      <span>瞄准 <b>按住右键 或 <kbd>Q</kbd></b></span>
+      <span>换弹 / 手榴弹 <b><kbd>R</kbd><kbd>G</kbd></b></span>
+      <span>互动 / 取弹 <b><kbd>E</kbd></b></span>
+      <span>步枪 / 驳壳枪 <b><kbd>1</kbd><kbd>2</kbd></b></span>
+      <span>出刀 / 按住格挡 <b><kbd>V</kbd><kbd>B</kbd></b></span>
+      <span>地图与补给 / 天台报点 <b><kbd>Tab</kbd><kbd>T</kbd></b></span>
+      <span>跟踪手记 / 使用物资 / 包扎 <b><kbd>J</kbd><kbd>X</kbd><kbd>H</kbd></b></span>
+      <span>街坊托付 / 挑选 <b><kbd>Y</kbd><kbd>←</kbd><kbd>→</kbd></b></span>
+      <span>暂停 / 返回 <b><kbd>Esc</kbd></b></span>
+      <span>性能统计 / 全屏 <b><kbd>F3</kbd><kbd>F11</kbd></b></span>
+    </div>
+    </div></div>
+    <div class="row"><button class="linebtn back">返回</button><button id="resetLook">恢复推荐手感</button></div>
+  </div>
+  <div id="letter" class="sheet read" hidden>
+    <div class="meta"><i></i>10 月 28 日<em></em>夜</div>
+    <h2>家书</h2>
+    <p>战斗的间隙，营里让每个人都给家中留几句话。阿满的右手缠着绷带，把铅笔递给了你。</p>
+    <blockquote>“头一个字，写个……娘。”</blockquote>
+    <button class="choice" id="choice1">娘，入冬了，记得把窗缝糊严实。</button>
+    <button class="choice" id="choice2">娘，弟弟的学费，在我枕下的铁盒里。</button>
+  </div>
+  <div id="end" class="sheet read" hidden>
+    <div class="meta"><i></i>1937 年 10 月 31 日<em></em>四行仓库 · 终章</div>
+    <h2>三个名字</h2>
+    <blockquote id="last"></blockquote>
+    <p id="returnLetter"></p><button id="readHome23" class="backPage23">重听点名和家书　↗</button>
+    <p>四天前，老周让你把三个人的名字写在同一张纸上。现在，最后一个名字，阿满自己写完了。</p>
+    <p class="faded">四行仓库守军奉命撤入公共租界后，被解除武装，随后被送往胶州路孤军营，失去了人身自由。沈砚三人的经历为虚构。</p>
+    <div id="results"></div>
+    <div class="row"><button class="mainbtn" id="depart18">下一幕　台儿庄</button><button id="replay">重打四行仓库</button><button data-go="home">返回标题</button></div>
+  </div>
+  <div id="foot"><span>单人战役</span><span>烽火山河　0.33</span></div>
+  <div id="err" hidden></div>
+</main>
+<script>/*GAME*/</script>
+</body>
+</html>

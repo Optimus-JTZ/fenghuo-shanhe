@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.mesh binary
+*.mp3 binary
+*.ttf binary
+src/** -text
+vendor/** -text
+先读我.txt -text
