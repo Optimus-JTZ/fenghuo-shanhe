@@ -2,7 +2,6 @@
 /assets/
 /.cache/
 /dist/
-/tools/lighting33.json
 /tools/census19.json
 *.blend
 *.blend[0-9]
